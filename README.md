@@ -1,3 +1,17 @@
+> ## ⚠️ 已退役 / Deprecated (2026-10-21)
+>
+> 本项目已被 **[quota-nanny](https://github.com/limpidwei/quota-nanny)** 取代。
+>
+> cc-resume 用 PowerShell UI Automation 往 Windows Terminal 标签页里"敲回车"——
+> 能工作，但依赖 GUI 状态、只能盯本机交互式会话。quota-nanny 用纯 shell
+> 「探测-退避-复活」：每 30 分钟一个最小探测请求，额度恢复后执行你指定的
+> 续跑命令并自动退出。零 GUI、跨平台（PowerShell + bash）、几乎零 token 成本。
+>
+> **This repo is archived and kept for reference only. Use
+> [quota-nanny](https://github.com/limpidwei/quota-nanny) instead.**
+>
+> ---
+
 # cc-resume
 
 Wake up idle **Claude Code** sessions in Windows Terminal after an API rate-limit
